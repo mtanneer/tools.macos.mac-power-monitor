@@ -1,0 +1,24 @@
+# Xcode build output
+dist/
+build/
+DerivedData/
+
+# Xcode user-specific files
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+
+# Xcode generated
+*.xcodeproj/project.xcworkspace/
+*.moved-aside
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Signing
+*.cer
+*.p12
+*.mobileprovision
+*.provisionprofile
